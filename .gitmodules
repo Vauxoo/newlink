@@ -44,3 +44,7 @@
 	path = l10n-mx-edi-hr-expense
 	url = git@git.vauxoo.com:mexico/l10n-mx-edi-hr-expense.git
 	branch = 19.0-gvm-company-scope
+[submodule "account-management-budget"]
+	path = account-management-budget
+	url = git@git.vauxoo.com:vauxoo/account-management-budget.git
+	branch = 19.0
