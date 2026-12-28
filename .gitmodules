@@ -45,3 +45,7 @@
 	path = multi-company
 	url = git@github.com:Vauxoo/multi-company.git
 	branch = 19.0
+[submodule "account-management-budget"]
+	path = account-management-budget
+	url = git@git.vauxoo.com:vauxoo/account-management-budget.git
+	branch = 19.0
