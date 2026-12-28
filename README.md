@@ -17,3 +17,4 @@ after cloning or pulling, run `git submodule sync && git submodule update --init
 | `server-backend` | `git@github.com:Vauxoo/server-backend.git` | 19.0 |
 | `viaticum-approval` | `git@git.vauxoo.com:vauxoo/viaticum-approval.git` | 19.0 |
 | `multi-company` | `git@github.com:Vauxoo/multi-company.git` | 19.0 |
+| `account-management-budget` | `git@git.vauxoo.com:vauxoo/account-management-budget.git` | 19.0 |
